@@ -1,0 +1,14 @@
+/home/alperentoker/RiderProjects/Study/OtobusYolcuTakipSistemi/OtobusYolcuTakipSistemi/bin/Debug/net9.0/OtobusYolcuTakipSistemi
+/home/alperentoker/RiderProjects/Study/OtobusYolcuTakipSistemi/OtobusYolcuTakipSistemi/bin/Debug/net9.0/OtobusYolcuTakipSistemi.deps.json
+/home/alperentoker/RiderProjects/Study/OtobusYolcuTakipSistemi/OtobusYolcuTakipSistemi/bin/Debug/net9.0/OtobusYolcuTakipSistemi.runtimeconfig.json
+/home/alperentoker/RiderProjects/Study/OtobusYolcuTakipSistemi/OtobusYolcuTakipSistemi/bin/Debug/net9.0/OtobusYolcuTakipSistemi.dll
+/home/alperentoker/RiderProjects/Study/OtobusYolcuTakipSistemi/OtobusYolcuTakipSistemi/bin/Debug/net9.0/OtobusYolcuTakipSistemi.pdb
+/home/alperentoker/RiderProjects/Study/OtobusYolcuTakipSistemi/OtobusYolcuTakipSistemi/obj/Debug/net9.0/OtobusYolcuTakipSistemi.GeneratedMSBuildEditorConfig.editorconfig
+/home/alperentoker/RiderProjects/Study/OtobusYolcuTakipSistemi/OtobusYolcuTakipSistemi/obj/Debug/net9.0/OtobusYolcuTakipSistemi.AssemblyInfoInputs.cache
+/home/alperentoker/RiderProjects/Study/OtobusYolcuTakipSistemi/OtobusYolcuTakipSistemi/obj/Debug/net9.0/OtobusYolcuTakipSistemi.AssemblyInfo.cs
+/home/alperentoker/RiderProjects/Study/OtobusYolcuTakipSistemi/OtobusYolcuTakipSistemi/obj/Debug/net9.0/OtobusYolcuTakipSistemi.csproj.CoreCompileInputs.cache
+/home/alperentoker/RiderProjects/Study/OtobusYolcuTakipSistemi/OtobusYolcuTakipSistemi/obj/Debug/net9.0/OtobusYolcuTakipSistemi.dll
+/home/alperentoker/RiderProjects/Study/OtobusYolcuTakipSistemi/OtobusYolcuTakipSistemi/obj/Debug/net9.0/refint/OtobusYolcuTakipSistemi.dll
+/home/alperentoker/RiderProjects/Study/OtobusYolcuTakipSistemi/OtobusYolcuTakipSistemi/obj/Debug/net9.0/OtobusYolcuTakipSistemi.pdb
+/home/alperentoker/RiderProjects/Study/OtobusYolcuTakipSistemi/OtobusYolcuTakipSistemi/obj/Debug/net9.0/OtobusYolcuTakipSistemi.genruntimeconfig.cache
+/home/alperentoker/RiderProjects/Study/OtobusYolcuTakipSistemi/OtobusYolcuTakipSistemi/obj/Debug/net9.0/ref/OtobusYolcuTakipSistemi.dll
